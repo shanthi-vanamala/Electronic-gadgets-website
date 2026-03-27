@@ -1,0 +1,27 @@
+const products = [
+  { id: 1, name: "Smartphone", price: 20000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsrGN-SJr7u0ap3q6sSDZ5VOjgG2PAdbKcLw&s" },
+  { id: 2, name: "Laptop", price: 50000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqoNOucYWDVt-X2PLHOqbZu795sgg2yjYC9A&s" },
+  { id: 3, name: "Smart Watch", price: 5000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5_BiytIY6-VeVqdfWWCSRUmu4_1cvU4Pmiw&s" },
+  { id: 4, name: "Headphones", price: 3000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KGXyUwKMGX05hetNYoUC-Za0AihXoVUUEg&s" },
+  { id: 5, name: "Television (TV)", price: 40000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsEYycY1EnVAQ-Pbu47pfwBG7StG9TxEZQPw&s" },
+  { id: 6, name: "Bluetooth Speaker", price: 2500, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJsCN1QhLk6KEQVV0KT43w6lM5dlOgrWHR9w&s" },
+  { id: 7, name: "Tablet", price: 15000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtAVknrKM4eI4ZGxgAJvT0NliZEQf8N6j8KQ&s" },
+  { id: 8, name: "Gaming Mouse", price: 1200, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoiGVduFFPwqYnYDbGlYOCNaNNx93yso6U8w&s" },
+  { id: 9, name: "Mechanical Keyboard", price: 3500, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz-poJ4pNFtoCOzLq0uYkv_22obsic8Tm8fA&s" },
+  { id: 10, name: "Power Bank", price: 1500, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRi7ByF_8oXeM8K7aiFWU-8pZK50WkQ-hjMwQ&s" },
+  { id: 11, name: "Wireless Earbuds", price: 4000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnPwg5NUe0TM2BFuTcNt-m1z8lA0xpjZz_6A&s" },
+  { id: 12, name: "Desktop Computer", price: 60000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKlI0lcnuSSfUJpExl2bGNeVUIQFyQoaL2jA&s" },
+  { id: 13, name: "Monitor", price: 12000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTscIekqkUGakQIyL9E3CoeqO5GKCDNwAe4Bg&s" },
+  { id: 14, name: "Printer", price: 8000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUnim07wlTQvpY4oEK3hJWI0UjeUAgnxKRg&s" },
+  { id: 15, name: "Webcam", price: 2000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTO5LOUe2sdhhfeuHEcBRRG_HDIiFtO5cZEZA&s" },
+  { id: 16, name: "Router", price: 1800, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtoQlQVmV1u1LkVB4cnYY0mUfNzyQ56QPleg&s" },
+  // { id: 17, name: "External Hard Drive", price: 5500, image: "https://www.google.com/imgres?q=external%20hard%20drive%20images&imgurl=https%3A%2F%2Fthumbs.dreamstime.com%2Fb%2Fexternal-hard-drive-hard-disk-hdd-isolated-white-backgro-isolated-external-hard-drive-hard-disk-hdd-white-122258518.jpg&imgrefurl=https%3A%2F%2Fwww.dreamstime.com%2Fphotos-images%2Fexternal-hard-drive-disk.html&docid=DlADT998o1ZwNM&tbnid=QPMK1LhSugxJeM&vet=12ahUKEwj9uciL87qTAxXn3zgGHb_5M_sQnPAOegQIJxAB..i&w=800&h=534&hcb=2&ved=2ahUKEwj9uciL87qTAxXn3zgGHb_5M_sQnPAOegQIJxAB" },
+  // { id: 18, name: "USB Flash Drive", price: 800, image: "https://www.google.com/imgres?q=USB%20flash%20drive%20images&imgurl=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F51YLC1E7WtL.jpg&imgrefurl=https%3A%2F%2Fwww.amazon.in%2FYSeaWolf-Computer-External-Storage-Rotated%2Fdp%2FB08JVCQPZL&docid=3X-2Ai4RVVERPM&tbnid=QZ8chqRbTUq1CM&vet=12ahUKEwi_i5qk87qTAxXJzzgGHZzEOPkQnPAOegQIGRAB..i&w=1601&h=1601&hcb=2&ved=2ahUKEwi_i5qk87qTAxXJzzgGHZzEOPkQnPAOegQIGRAB" },
+  // { id: 19, name: "Smart LED Bulb", price: 900, image: "https://www.google.com/imgres?q=smart%20LED%20bulb%20images&imgurl=https%3A%2F%2Fsm.pcmag.com%2Ft%2Fpcmag_me%2Freview%2Fa%2Faidot-link%2Faidot-linkind-matter-smart-light-bulb_vk1p.1920.jpg&imgrefurl=https%3A%2F%2Fme.pcmag.com%2Fen%2Fsmart-lighting%2F23737%2Faidot-linkind-matter-smart-light-bulb&docid=fkQYS9GJCUO_xM&tbnid=v_Vrw23Ok6srUM&vet=12ahUKEwjqy-C387qTAxX2zzgGHXWvHR0QnPAOegUIgAEQAQ..i&w=1920&h=1080&hcb=2&ved=2ahUKEwjqy-C387qTAxX2zzgGHXWvHR0QnPAOegUIgAEQAQ" },
+  // { id: 20, name: "Air Conditioner", price: 35000, image: "https://www.google.com/imgres?q=air%20conditioner%20%20images&imgurl=https%3A%2F%2Fpng.pngtree.com%2Fpng-vector%2F20250321%2Fourmid%2Fpngtree-summer-air-conditioning-refrigeration-evaporative-cooler-hvac-company-png-image_15821575.png&imgrefurl=https%3A%2F%2Fpngtree.com%2Fso%2Fair-conditioner&docid=HNy4uPAhxbOQ9M&tbnid=mmA1LcvldMARaM&vet=12ahUKEwi2tZ7Z87qTAxWDxDgGHXXVBpoQnPAOegQIERAB..i&w=504&h=360&hcb=2&ved=2ahUKEwi2tZ7Z87qTAxWDxDgGHXXVBpoQnPAOegQIERAB" },
+  // { id: 21, name: "Refrigerator", price: 30000, image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9tytX6U4zhXDdo38jAUNe60oIO4D-JZ9nsA&s" },
+  // { id: 22, name: "Washing Machine", price: 25000, image: "https://www.google.com/imgres?q=washing%20machine%20images&imgurl=https%3A%2F%2Fmedia.istockphoto.com%2Fid%2F1463361334%2Fphoto%2Fwashing-machine.jpg%3Fs%3D612x612%26w%3D0%26k%3D20%26c%3DXZbX6NeoxSvLldqyOFAm5yh0N-b5933E5wzfGRQtq_U%3D&imgrefurl=https%3A%2F%2Fwww.istockphoto.com%2Fphotos%2Fwashing-machine&docid=4IQg1RRcPLTpuM&tbnid=cBJWx3QlydOaIM&vet=12ahUKEwiMmIOE9LqTAxXQ2DgGHWpKLGcQnPAOegQIERAB..i&w=612&h=479&hcb=2&ved=2ahUKEwiMmIOE9LqTAxXQ2DgGHWpKLGcQnPAOegQIERAB" }
+
+];
+
+export default products;
