@@ -1,6 +1,6 @@
 import React from "react";
 
-function Navbar({ setPage, cart }) {
+function Navbar({ setPage, cart, setIsLoggedIn }) {
   return (
     <nav
       style={{
@@ -17,11 +17,15 @@ function Navbar({ setPage, cart }) {
         padding: "14px 20px",
         background: "#222",
         color: "white",
-        boxShadow: "0 2px 8px rgba(0,0,0,0.2)"
+        boxShadow: "0 2px 8px rgba(0,0,0,0.2)",
       }}
     >
-      <h2 style={{ margin: 0, fontSize: "20px" }}>MyShop</h2>
+      {/* Brand */}
+      <h2 style={{ margin: 0, fontSize: "20px", cursor: "pointer" }} onClick={() => setPage("home")}>
+        MyShop
+      </h2>
 
+      {/* Links */}
       <div style={{ display: "flex", gap: "20px", alignItems: "center" }}>
         <span onClick={() => setPage("home")} style={{ cursor: "pointer" }}>
           Home
@@ -57,6 +61,27 @@ function Navbar({ setPage, cart }) {
               {cart.length}
             </span>
           )}
+        </span>
+
+        {/* ✅ Logout Button */}
+        <span
+          onClick={() => {
+            setIsLoggedIn(false); // log out user
+            setPage("home"); // optional: reset page after logout
+          }}
+          style={{
+            cursor: "pointer",
+            color: "#f87171",
+            fontWeight: "bold",
+            padding: "5px 10px",
+            border: "1px solid #f87171",
+            borderRadius: "5px",
+            transition: "0.2s",
+          }}
+          onMouseOver={(e) => (e.target.style.background = "#f87171") & (e.target.style.color = "#fff")}
+          onMouseOut={(e) => (e.target.style.background = "transparent") & (e.target.style.color = "#f87171")}
+        >
+          Logout
         </span>
       </div>
     </nav>
